@@ -3,7 +3,7 @@
 
 sudo apt update
 FOR JRE                    sudo apt install fontconfig openjdk-21-jre -y
-FOR JDK                    sudo apt install openjdk-21-jdk
+FOR JDK                    sudo apt install openjdk-25-jdk -y
 
 java -version
 
